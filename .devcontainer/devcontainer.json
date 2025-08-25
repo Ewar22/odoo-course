@@ -1,0 +1,15 @@
+{
+    "name": "Odoo Dev",
+    "dockerComposeFile": "../docker-compose.yml",
+    "service": "odoo",
+    "workspaceFolder": "/mnt/extra-addons",
+    "remoteUser": "root",
+    "settings": {
+      "terminal.integrated.defaultProfile.linux": "bash"
+    },
+    "extensions": [
+      "ms-python.python",
+      "ms-azuretools.vscode-docker"
+    ]
+  }
+  

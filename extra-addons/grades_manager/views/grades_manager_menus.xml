@@ -1,0 +1,17 @@
+<!-- <?xml version="1.0" encoding="utf-8"?> -->
+<odoo>
+
+    <menuitem
+        id="grades_manager_menu"
+        name="Grades Manager"/>
+    <menuitem
+        id="grades_course_menu"
+        parent = "grades_manager.grades_manager_menu"
+        name="Course"
+        action = "grades_course_actions"/>
+    
+    <menuitem
+        id="teachers_menu"
+        parent = "grades_manager.grades_manager_menu"
+        name="Teachers"/>
+</odoo>

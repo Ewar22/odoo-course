@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="grades_course_actions" model="ir.actions.act_window">
+        <field name="name">Courses</field>
+        <!-- nombre tectnico de modelo de curso -->
+        <field name="res_model">grades.course</field> 
+        <!-- orden de vista tree=vista lista -->
+        <field name="view_mode">tree,form</field>
+    </record>
+    <record id="grades_course_tree_view" model="ir.ui.view">
+        <field name="name">grades.course.tree</field>
+        <field name="model">grades.course</field>
+        <field name="arch" type = "xml">
+            <tree string = "Courses">
+                <field name="name"/>
+                <field name="student_qty"/>
+                <field name="description"/>
+                <field name="is_active"/>
+                <field name="course_start"/>
+                <field name="course_end"/>
+                <field name="last_evaluation_date"/>
+                <field name="course_shift"/>
+            </tree>
+        </field>
+    </record>
+    <record id="grades_course_form_view" model="ir.ui.view">
+        <field name="name">grades.course.tree</field>
+        <field name="model">grades.course</field>
+        <field name="arch" type = "xml">
+            <form string = "Course">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="description"/>
+                            <field name="course_start"/>
+                            <field name="course_end"/>
+                        </group>
+                        <group>
+                            <field name="course_image"/>
+                            <field name="student_qty"/>
+                            <field name="last_evaluation_date"/>
+                            <field name="course_shift"/>
+                            <field name="is_active"/>
+                        </group>
+                    </group>
+                </sheet>
+                
+            </form>
+        </field>
+    </record>
+</odoo>
